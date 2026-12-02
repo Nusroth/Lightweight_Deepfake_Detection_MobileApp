@@ -29,7 +29,7 @@ Every folder has its own `README.md` with details. The notebooks are written for
 - **Datasets.** Celeb-DF and FF++ cannot be redistributed. Request access from the authors:
   - Celeb-DF: https://github.com/yuezunli/celeb-deepfakeforensics
   - FaceForensics++: https://github.com/ondyari/FaceForensics
-- **Training resume checkpoints (`latest.pt`)** and the `deepfake_lightweight_v2/artifacts` run folders. They are too large for GitHub and are kept in the team's Google Drive. The final app models (`.onnx`) and the `best.pt` / `.keras` weights are included.
+- The `deepfake_lightweight_v2/artifacts` run folders (about 1.5 GB of training checkpoints). The final app models (`.onnx`) and the `best.pt` / `.keras` weights are included.
 
 ## Team
 _Add team member names and supervisor here._

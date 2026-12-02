@@ -1,9 +1,4 @@
-# Training resume checkpoints (large; kept in Google Drive)
-latest.pt
-
 # Python
-__pycache__/
-*.pyc
 .ipynb_checkpoints/
 venv/
 .env
