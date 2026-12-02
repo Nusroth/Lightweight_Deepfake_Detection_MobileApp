@@ -1,0 +1,23 @@
+protocol,variant,subgroup,accuracy,n
+celeb_strict,RGB CNN (existing R01),Celeb-real,0.9629629629629629,108
+celeb_strict,RGB CNN (existing R01),Celeb-synthesis,0.9882352941176471,340
+celeb_strict,RGB CNN (existing R01),YouTube-real,0.9571428571428572,70
+celeb_strict,CNN + all forensic (stacked),Celeb-real,0.9722222222222222,108
+celeb_strict,CNN + all forensic (stacked),Celeb-synthesis,0.9882352941176471,340
+celeb_strict,CNN + all forensic (stacked),YouTube-real,0.9571428571428572,70
+ffpp_to_celeb,RGB CNN (existing R01),Celeb-real,0.7777777777777778,108
+ffpp_to_celeb,RGB CNN (existing R01),Celeb-synthesis,0.6558823529411765,340
+ffpp_to_celeb,RGB CNN (existing R01),YouTube-real,0.7285714285714285,70
+ffpp_to_celeb,CNN + all forensic (stacked),Celeb-real,0.7777777777777778,108
+ffpp_to_celeb,CNN + all forensic (stacked),Celeb-synthesis,0.6411764705882353,340
+ffpp_to_celeb,CNN + all forensic (stacked),YouTube-real,0.7428571428571429,70
+ffpp_in_domain,RGB CNN (existing R01),Deepfakes,0.9857142857142858,140
+ffpp_in_domain,RGB CNN (existing R01),Face2Face,0.9642857142857143,140
+ffpp_in_domain,RGB CNN (existing R01),FaceSwap,0.9785714285714285,140
+ffpp_in_domain,RGB CNN (existing R01),NeuralTextures,0.9214285714285714,140
+ffpp_in_domain,RGB CNN (existing R01),original,0.9428571428571428,140
+ffpp_in_domain,CNN + all forensic (stacked),Deepfakes,0.9857142857142858,140
+ffpp_in_domain,CNN + all forensic (stacked),Face2Face,0.9642857142857143,140
+ffpp_in_domain,CNN + all forensic (stacked),FaceSwap,0.9785714285714285,140
+ffpp_in_domain,CNN + all forensic (stacked),NeuralTextures,0.9071428571428571,140
+ffpp_in_domain,CNN + all forensic (stacked),original,0.9428571428571428,140

@@ -1,0 +1,18 @@
+{
+  "threshold": 0.6246220890136254,
+  "roc_auc": 0.9097513695743784,
+  "pr_auc": 0.932291302005084,
+  "accuracy": 0.8249027237354085,
+  "balanced_accuracy": 0.8285545722713864,
+  "precision_fake": 0.9081967213114754,
+  "recall_fake": 0.8171091445427728,
+  "recall_real": 0.84,
+  "f1_fake": 0.860248447204969,
+  "eer": 0.16545301306363253,
+  "tn": 147,
+  "fp": 28,
+  "fn": 62,
+  "tp": 277,
+  "videos": 514,
+  "experiment": "E04_mnv3small_highpass"
+}

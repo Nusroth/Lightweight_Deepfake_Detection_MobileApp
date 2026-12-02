@@ -1,0 +1,5 @@
+name: E01_mnv3small_baseline
+backbone: mobilenetv3small
+augmentation: none
+highpass: false
+distillation: false

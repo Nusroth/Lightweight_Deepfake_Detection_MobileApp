@@ -1,0 +1,26 @@
+{
+  "E01": {
+    "score_column": "video_logit",
+    "threshold_selection_domain": "Celeb-DF validation",
+    "thresholds": {
+      "max_balanced_accuracy": 2.1656795889139175,
+      "max_youden_j": 2.1656795889139175,
+      "max_f2": -1.16284796083346,
+      "eer_threshold": 2.4907088577747345,
+      "target_fake_recall_90": 2.46991066634655,
+      "target_fake_recall_95": 1.8547155559062958
+    }
+  },
+  "E06": {
+    "score_column": "fused_score",
+    "threshold_selection_domain": "Celeb-DF validation",
+    "thresholds": {
+      "max_balanced_accuracy": -0.770854495580991,
+      "max_youden_j": -0.770854495580991,
+      "max_f2": -1.6991257228387604,
+      "eer_threshold": -0.4838080881294948,
+      "target_fake_recall_90": -0.4887837218000173,
+      "target_fake_recall_95": -0.770854495580991
+    }
+  }
+}

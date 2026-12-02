@@ -1,0 +1,8 @@
+name: E05_mnv3small_distilled
+backbone: mobilenetv3small
+augmentation: domain
+highpass: false
+distillation: true
+teacher_experiment: E03_effnetb0_teacher
+temperature: 3.0
+alpha: 0.55

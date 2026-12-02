@@ -1,0 +1,13 @@
+{
+  "completed_at_utc": "2026-07-18T17:29:50.183586+00:00",
+  "project_root": "/content/drive/MyDrive/deepfake_mobile_generalization",
+  "ffpp_zip": "/content/drive/MyDrive/Datasets/Faceforensic.zip",
+  "experiment": "E01_mnv3small_baseline",
+  "videos_per_batch": 200,
+  "frames_per_video": 8,
+  "min_valid_frames": 4,
+  "image_size": 224,
+  "jpeg_quality": 92,
+  "threshold": 0.8956955551818946,
+  "dataset_fingerprint": "c2bc74680294abef60e37cb86206b25d0cdbeb71c7333a9bd8acb8365b1fd77d"
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0F17</color>
+    <color name="surface">#121A27</color>
+    <color name="surface2">#1A2333</color>
+    <color name="stroke">#223047</color>
+    <color name="text">#F2F6FC</color>
+    <color name="muted">#8A96AB</color>
+    <color name="muted2">#6B778C</color>
+    <color name="accent">#4F8CFF</color>
+    <color name="teal">#2DD4BF</color>
+    <color name="real">#22C55E</color>
+    <color name="fake">#F43F5E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="amber">#F59E0B</color>
+</resources>

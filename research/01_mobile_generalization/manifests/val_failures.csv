@@ -1,0 +1,7 @@
+video_key,relative_path,filename,source_folder,primary_identity,label,label_name,dataset,reason,valid_faces
+celebdf::Celeb-synthesis/id40_id48_0009.mp4,Celeb-synthesis/id40_id48_0009.mp4,id40_id48_0009.mp4,Celeb-synthesis,id40,1,fake,CelebDF,insufficient_valid_faces,3
+celebdf::Celeb-real/id54_0001.mp4,Celeb-real/id54_0001.mp4,id54_0001.mp4,Celeb-real,id54,0,real,CelebDF,insufficient_valid_faces,1
+celebdf::Celeb-real/id8_0007.mp4,Celeb-real/id8_0007.mp4,id8_0007.mp4,Celeb-real,id8,0,real,CelebDF,insufficient_valid_faces,2
+celebdf::Celeb-synthesis/id8_id4_0007.mp4,Celeb-synthesis/id8_id4_0007.mp4,id8_id4_0007.mp4,Celeb-synthesis,id8,1,fake,CelebDF,insufficient_valid_faces,3
+celebdf::YouTube-real/00183.mp4,YouTube-real/00183.mp4,00183.mp4,YouTube-real,00183,0,real,CelebDF,insufficient_valid_faces,3
+celebdf::YouTube-real/00084.mp4,YouTube-real/00084.mp4,00084.mp4,YouTube-real,00084,0,real,CelebDF,insufficient_valid_faces,3

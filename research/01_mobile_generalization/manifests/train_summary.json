@@ -1,0 +1,37 @@
+{
+  "split": "train",
+  "input_videos": 5109,
+  "accepted_videos": 5076,
+  "written_frames": 40460,
+  "failed_videos": 33,
+  "real_frames": 4738,
+  "fake_frames": 35722,
+  "minimum_pixel_std": 16.75953397844417,
+  "shards": {
+    "0": [
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_real-000.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_real-001.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_real-002.tfrecord"
+    ],
+    "1": [
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-000.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-001.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-002.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-003.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-004.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-005.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-006.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-007.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-008.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-009.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-010.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-011.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-012.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-013.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-014.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-015.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-016.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/train_fake-017.tfrecord"
+    ]
+  }
+}

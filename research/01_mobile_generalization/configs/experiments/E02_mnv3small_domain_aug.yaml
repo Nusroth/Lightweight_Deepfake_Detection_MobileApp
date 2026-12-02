@@ -1,0 +1,5 @@
+name: E02_mnv3small_domain_aug
+backbone: mobilenetv3small
+augmentation: domain
+highpass: false
+distillation: false

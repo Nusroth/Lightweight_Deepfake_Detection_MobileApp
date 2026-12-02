@@ -1,0 +1,5 @@
+video_key,relative_path,filename,source_folder,primary_identity,label,label_name,dataset,reason,valid_faces
+celebdf::YouTube-real/00279.mp4,YouTube-real/00279.mp4,00279.mp4,YouTube-real,00279,0,real,CelebDF,insufficient_valid_faces,1
+celebdf::Celeb-synthesis/id8_id5_0008.mp4,Celeb-synthesis/id8_id5_0008.mp4,id8_id5_0008.mp4,Celeb-synthesis,id8,1,fake,CelebDF,insufficient_valid_faces,0
+celebdf::YouTube-real/00271.mp4,YouTube-real/00271.mp4,00271.mp4,YouTube-real,00271,0,real,CelebDF,insufficient_valid_faces,3
+celebdf::YouTube-real/00286.mp4,YouTube-real/00286.mp4,00286.mp4,YouTube-real,00286,0,real,CelebDF,insufficient_valid_faces,1

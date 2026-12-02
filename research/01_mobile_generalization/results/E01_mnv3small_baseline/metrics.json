@@ -1,0 +1,18 @@
+{
+  "threshold": 0.8974203145817314,
+  "roc_auc": 0.961685630004214,
+  "pr_auc": 0.9766531264641111,
+  "accuracy": 0.8715953307392996,
+  "balanced_accuracy": 0.8833038348082596,
+  "precision_fake": 0.9534883720930233,
+  "recall_fake": 0.8466076696165191,
+  "recall_real": 0.92,
+  "f1_fake": 0.896875,
+  "eer": 0.12194690265486724,
+  "tn": 161,
+  "fp": 14,
+  "fn": 52,
+  "tp": 287,
+  "videos": 514,
+  "experiment": "E01_mnv3small_baseline"
+}

@@ -1,0 +1,19 @@
+{
+  "split": "test",
+  "input_videos": 518,
+  "accepted_videos": 514,
+  "written_frames": 4080,
+  "failed_videos": 4,
+  "real_frames": 1380,
+  "fake_frames": 2700,
+  "minimum_pixel_std": 17.2898882504344,
+  "shards": {
+    "0": [
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/test_real-000.tfrecord"
+    ],
+    "1": [
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/test_fake-000.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/test_fake-001.tfrecord"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "split": "val",
+  "input_videos": 902,
+  "accepted_videos": 896,
+  "written_frames": 7133,
+  "failed_videos": 6,
+  "real_frames": 816,
+  "fake_frames": 6317,
+  "minimum_pixel_std": 7.773102444318356,
+  "shards": {
+    "0": [
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/val_real-000.tfrecord"
+    ],
+    "1": [
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/val_fake-000.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/val_fake-001.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/val_fake-002.tfrecord",
+      "/content/drive/MyDrive/deepfake_mobile_generalization/tfrecords/val_fake-003.tfrecord"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+name: E03_effnetb0_teacher
+backbone: efficientnetb0
+augmentation: domain
+highpass: false
+distillation: false

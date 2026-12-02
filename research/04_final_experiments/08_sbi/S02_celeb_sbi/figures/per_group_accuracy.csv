@@ -1,0 +1,4 @@
+source_group,videos,accuracy
+Celeb-real,108,0.9907407407407407
+Celeb-synthesis,340,0.9529411764705882
+YouTube-real,70,0.9428571428571428

@@ -1,0 +1,3 @@
+experiment,recommended_balanced_rule,balanced_accuracy,balanced_fake_recall,recommended_sensitive_rule,sensitive_fake_recall,sensitive_real_recall
+E01,max_f2,0.6150939738174223,0.4256843652397575,max_f2,0.4256843652397575,0.804503582395087
+E06,max_f2,0.6144483134131694,0.3240859819952232,max_f2,0.3240859819952232,0.9048106448311156

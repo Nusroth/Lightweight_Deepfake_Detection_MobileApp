@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deepfake Detector V2</string>
+    <string name="app_title">Deepfake Detector</string>
+    <string name="app_subtitle">On-device AI video forensics · offline</string>
+
+    <string name="empty_title">Select a video to analyze</string>
+    <string name="empty_subtitle">Runs fully on this phone. Nothing is uploaded.</string>
+    <string name="badge_analyzing">● ANALYZING</string>
+
+    <string name="action_pick">Choose video</string>
+    <string name="action_reanalyze">Re-analyze</string>
+
+    <string name="label_result">RESULT</string>
+    <string name="label_live">LIVE ANALYSIS</string>
+    <string name="verdict_idle">Ready</string>
+    <string name="detail_idle">Pick a video. It plays here while the model checks every sampled face.</string>
+    <string name="verdict_scanning">Scanning…</string>
+    <string name="detail_scanning">Reading frames and finding the face</string>
+    <string name="verdict_live">Analyzing…</string>
+    <string name="detail_live">Running estimate is %1$s</string>
+    <string name="verdict_real">Likely real</string>
+    <string name="verdict_fake">Likely deepfake</string>
+    <string name="verdict_no_face">No clear face</string>
+    <string name="verdict_error">Could not analyze</string>
+    <string name="detail_result">Fake probability %1$s · decision threshold %2$s</string>
+    <string name="detail_no_face">Usable faces in %1$d of %2$d sampled frames. Try a clip with a clear, front-facing face.</string>
+    <string name="agreement">%1$d of %2$d face frames agree</string>
+    <string name="agreement_low">%1$d of %2$d frames agree · low confidence, review manually</string>
+
+    <string name="status_scanning">Frame %1$d of %2$d</string>
+    <string name="status_done">Done in %1$s s · %2$d of %3$d frames had a usable face · on-device</string>
+    <string name="status_waiting_model">Waiting for the model to finish loading…</string>
+    <string name="status_model_error">Model failed to load: %1$s</string>
+
+    <string name="evidence_title">Frame-by-frame evidence</string>
+    <string name="evidence_subtitle">Each bar is one sampled frame’s fake score. Tap a bar or a face to jump to that moment.</string>
+
+    <string name="how_title">How it works</string>
+    <string name="how_steps">1. 16 frames are taken evenly across the video, by exact frame number.\n2. YuNet finds the face and its eyes; the face is rotated level and cropped.\n3. MobileNetV3-Large scores each face on the phone with ONNX Runtime.\n4. The scores are averaged, calibrated, and compared with a threshold chosen on validation data.</string>
+    <string name="model_info">Model: MobileNetV3-Large (4.2 M parameters)\nTrained on: %1$s\nTest AUC: %2$s\nInput: %3$d frames · %4$d × %4$d px aligned faces</string>
+    <string name="disclaimer">Decision support, not forensic proof. Results are most reliable on face-swap videos similar to the training data.</string>
+    <string name="model_specialist">Specialist · Celeb-DF</string>
+    <string name="model_generalist">Generalist · FF++ → Celeb-DF</string>
+    <string name="hint_specialist">Trained on Celeb-DF v2 plus self-blended fakes (real faces blended with themselves), which teaches generic blending traces. Most accurate on Celeb-DF-style face swaps (test AUC %1$s); unseen FF++ manipulations AUC %2$s.</string>
+    <string name="hint_generalist">Trained only on FaceForensics++ and run on Celeb-DF without retraining: a test of generalization to unseen deepfakes (FF++ AUC %1$s · Celeb-DF AUC %2$s).</string>
+    <string name="chip_loading">Loading model…</string>
+    <string name="chip_ready">● %1$s ready</string>
+    <string name="chip_specialist">Specialist</string>
+    <string name="chip_generalist">Generalist</string>
+    <string name="model_info_cross">Model: MobileNetV3-Large (4.2 M parameters)\nTrained on: %1$s\nIn-domain test AUC: %2$s · %3$s AUC: %4$s\nInput: %5$d frames · %6$d × %6$d px aligned faces</string>
+    <string name="warn_title">⚠ Check the input — this verdict is less reliable:</string>
+    <string name="warn_dark">• The video is dark (face brightness %1$d/255). In our tests, under-exposed video changed 11%% of verdicts. Use a well-lit clip.</string>
+    <string name="warn_small_face">• The face is small (about %1$d px). Faces under ~80 px lose the detail the model relies on; use a closer or higher-resolution clip.</string>
+    <string name="warn_several_faces">• Several faces appear. Only the largest face was analysed.</string>
+    <string name="warn_few_faces">• A face was found in only %1$d of %2$d sampled frames.</string>
+    <string name="selftest_button">Run on-device self-test…</string>
+    <string name="selftest_intro_title">On-device self-test</string>
+    <string name="selftest_intro">Choose the folder that holds the 20 reference videos of this model bundle (exported by notebook 10). The app analyses each one and compares its score with the score the Python pipeline produced for the same file. It takes about a minute.</string>
+    <string name="selftest_choose">Choose folder</string>
+    <string name="selftest_running">Self-test: video %1$d of %2$d…</string>
+    <string name="selftest_none">No reference videos found in that folder. Expected file names such as id29_0009.mp4 or 00259.mp4.</string>
+    <string name="selftest_title_pass">Self-test PASSED (%1$s)</string>
+    <string name="selftest_title_check">Self-test: CHECK (%1$s)</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "experiment": "E06_e01_e03_score_fusion",
+  "component_models": [
+    "E01_mnv3small_baseline",
+    "E03_effnetb0_teacher"
+  ],
+  "fusion_type": "validation_standardized_logit_weighted_average",
+  "weight_selection_domain": "Celeb-DF validation",
+  "weight_selection_metric": "ROC-AUC",
+  "threshold_selection_domain": "Celeb-DF validation",
+  "threshold_selection_metric": "balanced_accuracy",
+  "alpha_e01": 0.68,
+  "alpha_e03": 0.31999999999999995,
+  "threshold": -0.770854495580991,
+  "normalization": {
+    "e01": {
+      "mean": 3.6341774628031303,
+      "std": 2.639798853124585
+    },
+    "e03": {
+      "mean": 3.87139820269079,
+      "std": 2.946240716478884
+    }
+  },
+  "celebdf_validation_videos": 896,
+  "celebdf_test_videos": 514,
+  "ffpp_test_videos": 6420,
+  "scientific_rule": "No FF++ label was used for normalization, weight selection, or threshold selection."
+}

@@ -1,0 +1,8 @@
+label_name,method,input_videos,accepted_videos,rejected_videos,acceptance_rate
+fake,DeepFakeDetection,1000,567,433,0.567
+fake,Deepfakes,1000,975,25,0.975
+fake,Face2Face,1000,974,26,0.974
+fake,FaceShifter,1000,977,23,0.977
+fake,FaceSwap,1000,976,24,0.976
+fake,NeuralTextures,1000,974,26,0.974
+real,original,1000,977,23,0.977
