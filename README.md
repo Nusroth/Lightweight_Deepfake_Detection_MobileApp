@@ -30,6 +30,3 @@ Every folder has its own `README.md` with details. The notebooks are written for
   - Celeb-DF: https://github.com/yuezunli/celeb-deepfakeforensics
   - FaceForensics++: https://github.com/ondyari/FaceForensics
 - The `deepfake_lightweight_v2/artifacts` run folders (about 1.5 GB of training checkpoints). The final app models (`.onnx`) and the `best.pt` / `.keras` weights are included.
-
-## Team
-_Add team member names and supervisor here._
