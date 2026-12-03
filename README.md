@@ -30,5 +30,5 @@ Every folder has its own `README.md` with details. The notebooks are written for
 - **Datasets.** Celeb-DF and FF++ cannot be redistributed. Request access from the authors:
   - Celeb-DF: https://github.com/yuezunli/celeb-deepfakeforensics
   - FaceForensics++: https://github.com/ondyari/FaceForensics
-- From `02_lightweight_v2/artifacts`: the model weights (`best.pt`, `latest.pt`, `.onnx`, `.tflite`), frame-level prediction files, figures, older runs and face-crop archives. Only the metrics and settings of the final runs are included here. The app's FF++ model (`deepfake_r01.onnx`) is already in the Android app's assets.
+- From `02_lightweight_v2/artifacts`: the training resume checkpoints (`latest.pt`), frame-level prediction files, figures, older runs and face-crop archives. The final runs' `best.pt` weights, metrics and the app exports (`.onnx`, `.tflite`) are included.
 - Test videos and frames taken from dataset or third-party videos.
