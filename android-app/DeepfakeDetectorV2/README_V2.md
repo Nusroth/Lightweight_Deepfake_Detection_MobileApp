@@ -60,7 +60,7 @@ confident fake; far below it → close to 100% confident real.
 ## Build
 
 1. Open the `DeepfakeDetectorV2` folder in Android Studio (same AGP 9.4.1 / Gradle setup as the original app).
-2. Check the assets (each model is 16 MB; the project zip leaves both out):
+2. Check the assets (each model is 16 MB; both are included in this repo):
    - `app/src/main/assets/face_detection_yunet_2023mar.onnx`
    - `app/src/main/assets/celebdf/deepfake_s02_sbi.onnx` + `app_preprocessing.json` + `reference_predictions.csv`
      (25 Nov S02 bundle from `deepfake_final_experiments/11_export_S02/app_bundle/`)
