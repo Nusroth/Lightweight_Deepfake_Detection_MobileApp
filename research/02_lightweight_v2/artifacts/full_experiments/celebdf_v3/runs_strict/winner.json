@@ -1,0 +1,4 @@
+{
+  "winner": "R01",
+  "rule": "max val AUC; within 0.005 the lowest CPU latency"
+}

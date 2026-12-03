@@ -1,0 +1,2 @@
+run,backbone,image_size,best_epoch,best_val_auc,val_loss,val_f1@0.5,val_bal_acc@0.5,parameters,cpu_latency_ms,mib_fp32
+R01,mobilenet_v3_large,256,16,0.9996576124172564,0.0338382625869808,0.9970238095238096,0.9970326409495548,4203313,22.94050079999579,16.034366607666016

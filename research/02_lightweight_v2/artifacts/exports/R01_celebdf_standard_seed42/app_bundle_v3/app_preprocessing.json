@@ -1,0 +1,60 @@
+{
+  "model_files": {
+    "fp32": "deepfake_r01_fp32.tflite",
+    "onnx": "deepfake_r01.onnx"
+  },
+  "input": {
+    "shape": [
+      1,
+      256,
+      256,
+      3
+    ],
+    "layout": "NHWC",
+    "dtype": "float32",
+    "range": "0..255",
+    "color": "RGB",
+    "normalization": "inside the model (do not normalize in the app)"
+  },
+  "output": {
+    "shape": [
+      1,
+      1
+    ],
+    "meaning": "raw fake logit for one face crop"
+  },
+  "face_detector": {
+    "name": "YuNet 2023mar (OpenCV FaceDetectorYN; available in the OpenCV Android SDK)",
+    "file": "face_detection_yunet_2023mar.onnx",
+    "score_threshold": 0.6,
+    "nms_threshold": 0.3,
+    "pick": "largest face (w*h)",
+    "min_face_px": 40
+  },
+  "alignment": {
+    "roll": "rotate so the two eye landmarks are level (clip to \u00b130\u00b0)",
+    "box": "square, side = 1.3 \u00d7 max(w, h) of the detector box, centred on the box centre",
+    "resample": "warp directly to 256\u00d7256, bilinear, reflect border",
+    "reference": "align_crop() in Library C"
+  },
+  "sampling": {
+    "frames": 16,
+    "positions": "uniform from 2% to 98% of the clip",
+    "min_valid_faces": 4,
+    "if_fewer": "NO_FACE / LOW_QUALITY"
+  },
+  "aggregation": "mean of frame logits (not of probabilities)",
+  "calibration": {
+    "temperature": 0.6750022216554363,
+    "probability": "sigmoid(mean_logit / temperature)"
+  },
+  "decision": {
+    "threshold": 0.27,
+    "uncertain_low": 0.05,
+    "rule": "FAKE if p >= threshold; REAL if p < uncertain_low; otherwise UNCERTAIN"
+  },
+  "box_scale": 1.3,
+  "trained_on": "Celeb-DF v2 (standard protocol)",
+  "source_run": "artifacts/full_experiments/celebdf_v3/runs_strict/R01",
+  "source_test_auc": 0.9971249173826834
+}

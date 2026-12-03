@@ -1,0 +1,92 @@
+{
+  "configuration": {
+    "warmup_runs": 2,
+    "benchmark_runs": 20,
+    "runtime": "ONNX Runtime CPU",
+    "decision_threshold": 0.8007274222957093
+  },
+  "startup": {
+    "yunet_initialization_ms": 9.334300004411489,
+    "onnx_session_loading_ms": 94.65559996897355
+  },
+  "videos": {
+    "real_test": {
+      "prediction": "REAL",
+      "fake_probability": 1.1920928955078125e-07,
+      "faces_used": 4,
+      "frame_indices": [
+        40,
+        130,
+        265,
+        356
+      ],
+      "face_extraction": {
+        "mean_ms": 610.9545550018083,
+        "median_ms": 603.3621999958996,
+        "min_ms": 588.4779000189155,
+        "max_ms": 663.7483999948017,
+        "p95_ms": 659.9773750349414
+      },
+      "preprocessing": {
+        "mean_ms": 6.04989500134252,
+        "median_ms": 6.0919000243302435,
+        "min_ms": 5.149700038600713,
+        "max_ms": 7.1582000236958265,
+        "p95_ms": 7.058259981567971
+      },
+      "onnx_inference": {
+        "mean_ms": 20.946974991238676,
+        "median_ms": 22.04844995867461,
+        "min_ms": 15.957799972966313,
+        "max_ms": 24.04059999389574,
+        "p95_ms": 22.95797998958733
+      },
+      "total": {
+        "mean_ms": 637.9737749957712,
+        "median_ms": 631.8139499926474,
+        "min_ms": 611.4168000058271,
+        "max_ms": 687.1967000188306,
+        "p95_ms": 686.9233849836746
+      }
+    },
+    "fake_test": {
+      "prediction": "DEEPFAKE",
+      "fake_probability": 0.9879026412963867,
+      "faces_used": 4,
+      "frame_indices": [
+        30,
+        100,
+        202,
+        272
+      ],
+      "face_extraction": {
+        "mean_ms": 345.26606999570504,
+        "median_ms": 344.7030000097584,
+        "min_ms": 338.5163000202738,
+        "max_ms": 352.9460999998264,
+        "p95_ms": 352.37495996407233
+      },
+      "preprocessing": {
+        "mean_ms": 5.620169997564517,
+        "median_ms": 5.561850004596636,
+        "min_ms": 4.990299989003688,
+        "max_ms": 6.631100026424974,
+        "p95_ms": 6.368045014096424
+      },
+      "onnx_inference": {
+        "mean_ms": 21.268550006789155,
+        "median_ms": 22.083050018409267,
+        "min_ms": 16.530999972019345,
+        "max_ms": 23.803099989891052,
+        "p95_ms": 23.722730041481555
+      },
+      "total": {
+        "mean_ms": 372.17713000427466,
+        "median_ms": 371.55944999540225,
+        "min_ms": 360.59799999929965,
+        "max_ms": 380.10559999383986,
+        "p95_ms": 379.3841699749464
+      }
+    }
+  }
+}

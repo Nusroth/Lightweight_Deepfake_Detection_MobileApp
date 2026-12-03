@@ -18,8 +18,9 @@ To build it, open `android-app/DeepfakeDetectorV2` in Android Studio and run it 
 ## Research pipeline (`research/`)
 | Folder | What it contains |
 |---|---|
+| `00_prototype/` | Early PyTorch prototype scripts: fine-tuning experiments 2–9, video prediction, ONNX export and checks, benchmarks, and the detection review (`DETECTION_REVIEW.md`) |
 | `01_mobile_generalization/` | First frame-based TFRecord pipeline (Keras): setup, splits, experiments E01–E04, LiteRT export, score fusion, temporal pooling |
-| `02_lightweight_v2/` | Main PyTorch pipeline: dataset EDA, splitting, Celeb-DF and FF++ full experiments, app model export |
+| `02_lightweight_v2/` | Main PyTorch pipeline: dataset EDA, splitting, Celeb-DF and FF++ full experiments, app model export. `artifacts/` holds the metrics of the final v3 runs and the app export settings |
 | `03_multistream_fusion/` | Notebook 07: hand-crafted forensic streams (high-pass, noise, optical flow) fused with the CNN |
 | `04_final_experiments/` | Notebooks 08–12: SBI generalization, robustness and stability, app model/video export, small vs. large backbone |
 
@@ -29,4 +30,5 @@ Every folder has its own `README.md` with details. The notebooks are written for
 - **Datasets.** Celeb-DF and FF++ cannot be redistributed. Request access from the authors:
   - Celeb-DF: https://github.com/yuezunli/celeb-deepfakeforensics
   - FaceForensics++: https://github.com/ondyari/FaceForensics
-- The `deepfake_lightweight_v2/artifacts` run folders (about 1.5 GB of training checkpoints). The final app models (`.onnx`) and the `best.pt` / `.keras` weights are included.
+- From `02_lightweight_v2/artifacts`: the model weights (`best.pt`, `latest.pt`, `.onnx`, `.tflite`), frame-level prediction files, figures, older runs and face-crop archives. Only the metrics and settings of the final runs are included here. The app's FF++ model (`deepfake_r01.onnx`) is already in the Android app's assets.
+- Test videos and frames taken from dataset or third-party videos.

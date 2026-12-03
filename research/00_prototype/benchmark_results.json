@@ -1,0 +1,74 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "python": "3.14.4",
+    "pytorch": "2.11.0+cpu",
+    "onnxruntime": "1.30.0"
+  },
+  "configuration": {
+    "warmup_runs": 10,
+    "benchmark_runs": 100,
+    "device": "CPU"
+  },
+  "model_sizes_mb": {
+    "pytorch": 16.223958015441895,
+    "onnx": 16.036314010620117
+  },
+  "videos": {
+    "real_test": {
+      "input_shape": [
+        1,
+        4,
+        3,
+        224,
+        224
+      ],
+      "pytorch_probability": 1.0346226986257534e-07,
+      "onnx_probability": 1.1920928955078125e-07,
+      "probability_difference": 1.574701968820591e-08,
+      "pytorch_latency": {
+        "mean_ms": 74.37037799682003,
+        "median_ms": 72.41999995312653,
+        "min_ms": 57.4925999972038,
+        "max_ms": 151.36730001540855,
+        "p95_ms": 96.13957998226397
+      },
+      "onnx_latency": {
+        "mean_ms": 22.74088899604976,
+        "median_ms": 22.487749985884875,
+        "min_ms": 17.513300001155585,
+        "max_ms": 29.475899995304644,
+        "p95_ms": 26.077905000420287
+      },
+      "onnx_speedup": 3.2703373210140834
+    },
+    "fake_test": {
+      "input_shape": [
+        1,
+        4,
+        3,
+        224,
+        224
+      ],
+      "pytorch_probability": 0.987902820110321,
+      "onnx_probability": 0.9879026412963867,
+      "probability_difference": 1.7881393432617188e-07,
+      "pytorch_latency": {
+        "mean_ms": 74.31012500252109,
+        "median_ms": 72.68974996986799,
+        "min_ms": 67.6876999787055,
+        "max_ms": 110.8842000248842,
+        "p95_ms": 85.19433500478044
+      },
+      "onnx_latency": {
+        "mean_ms": 23.012166001135483,
+        "median_ms": 22.35665003536269,
+        "min_ms": 14.923100010491908,
+        "max_ms": 107.2085999767296,
+        "p95_ms": 24.652770016109564
+      },
+      "onnx_speedup": 3.2291669110528067
+    }
+  }
+}

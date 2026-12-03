@@ -1,0 +1,4 @@
+method,videos,accuracy
+Celeb-real,108,0.9722222222222222
+Celeb-synthesis,340,1.0
+YouTube-real,70,0.9571428571428572
